@@ -1,0 +1,36 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "references\\capabilities\\asset-compare.md": "ef4b42d5caeff33952eab02b68684e1d2e4f8e2f0e741d6077f65e7ab5fc8557",
+    "references\\capabilities\\company-value.md": "1deb15c133f2c35acab3178234e71861f54bce5fcd6a1bea9f831a52283fdffb",
+    "references\\capabilities\\event-transmission.md": "988e3035963624ba18221b57826f5415876218b2a77db38447c3f2b98d770e5e",
+    "references\\capabilities\\market-evidence.md": "e4e7dc67c8f2fc326a11425c51db241bd6249a6a7c6b879ccc8bc93b9ba6b362",
+    "references\\capabilities\\opinion-review.md": "8012d8ee506ed4b38620c55a1dc2948eea58df60bb7dcde962666c51025d671d",
+    "references\\capabilities\\risk-fit.md": "9a762dfa84656b79ebb26b1390a882f6be4c4c2ed4cf9f7cb6a62b7a550a9be1",
+    "references\\capability-index.md": "1f6f7cde3fed49f1631ef3d7f86b5762a687b8f036a6dfd8378f7962513fb32f",
+    "references\\cheatsheet.md": "d8d72ce9390ba68f7820213c5e84e27a185c6004e2a83e71985c34102f7f05f5",
+    "references\\glossary.md": "d548ea5ed8c389dbf28143de0d38774d4c2c3cf185a6c7ac5cd18e319c5c380a",
+    "references\\overview.md": "0e2fb93de6fecf8154392241b226ddd59beb751d98f043b58ce8372cbcfed619",
+    "SKILL.md": "60714e8ae33144e242608d18fc1a2e94a4f66e2870b999b6362ec7a989b6bb00"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.li-daxiao-investment",
+  "bundle_sha256": "10ee9912e02a95bd265dc2a672d3b5be60456924ca2bd170d096315edd04d568",
+  "variant": "single",
+  "run_id": "run-20261130-233251-947dc6",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 0,
+    "capability_count": 6,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}
